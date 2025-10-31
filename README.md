@@ -48,6 +48,48 @@ The portal includes **five main pages**, each built as a separate React componen
 
 ---
 
+##  Functionality Summary
+
+| **Feature** | **Description** |
+|--------------|----------------|
+| **Login Page** | Authenticates users using stored credentials via Axios and backend APIs. |
+| **Session Management** | Maintains user sessions and provides secure logout functionality. |
+| **Routing** | Enables smooth navigation between pages using React Router. |
+| **Dynamic Rendering** | Job listings dynamically rendered using React’s `map()` from `jobPosts` array. |
+| **Material UI Design** | Uniform design with responsive components like Cards, AppBar, and Typography. |
+| **Backend Integration** | Fetches company images and validates credentials via REST APIs. |
+| **Data Handling** | Frontend job data maintained as objects; backend manages image and user data. |
+| **Error Handling** | Axios integrated with error management for failed requests. |
+| **Scalability** | REST architecture and modular file structure for future expansion. |
+| **Version Control** | Clean GitHub repo with `.gitignore` excluding node_modules, build files, and logs. |
+
+---
+
+##  Future Enhancements
+
+- Add **Sign-Up** and **Profile Management** modules  
+- Fetch **user-specific company images** from backend  
+- Integrate with **real databases** (MongoDB/MySQL)  
+- Add **job search, filter, and sort** functionalities  
+- Implement **role-based dashboards** for admin and job seekers  
+
+---
+
+##  Version Control
+
+All code maintained under version control with `.gitignore` excluding:
+- `node_modules`
+- `build/`
+- `.env`
+- Temporary log/cache files
+
+---
+
+## Author
+
+**Cherukuru Swaapnika Chowdary**
+https://www.linkedin.com/in/swaapnika-cherukuru-926990228/
+
 ##  Sample Job Data
 
 ```javascript
@@ -95,45 +137,3 @@ const jobPosts = [
     applyLink: 'https://example.com/apply/project-manager',
   },
 ];
-
-##  Functionality Summary
-
-| **Feature** | **Description** |
-|--------------|----------------|
-| **Login Page** | Authenticates users using stored credentials via Axios and backend APIs. |
-| **Session Management** | Maintains user sessions and provides secure logout functionality. |
-| **Routing** | Enables smooth navigation between pages using React Router. |
-| **Dynamic Rendering** | Job listings dynamically rendered using React’s `map()` from `jobPosts` array. |
-| **Material UI Design** | Uniform design with responsive components like Cards, AppBar, and Typography. |
-| **Backend Integration** | Fetches company images and validates credentials via REST APIs. |
-| **Data Handling** | Frontend job data maintained as objects; backend manages image and user data. |
-| **Error Handling** | Axios integrated with error management for failed requests. |
-| **Scalability** | REST architecture and modular file structure for future expansion. |
-| **Version Control** | Clean GitHub repo with `.gitignore` excluding node_modules, build files, and logs. |
-
----
-
-##  Future Enhancements
-
-- Add **Sign-Up** and **Profile Management** modules  
-- Fetch **user-specific company images** from backend  
-- Integrate with **real databases** (MongoDB/MySQL)  
-- Add **job search, filter, and sort** functionalities  
-- Implement **role-based dashboards** for admin and job seekers  
-
----
-
-##  Version Control
-
-All code maintained under version control with `.gitignore` excluding:
-- `node_modules`
-- `build/`
-- `.env`
-- Temporary log/cache files
-
----
-
-## Author
-
-**Cherukuru Swaapnika Chowdary**
-https://www.linkedin.com/in/swaapnika-cherukuru-926990228/
